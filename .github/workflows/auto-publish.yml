@@ -10,8 +10,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
-      - uses: w3c/spec-prod@v2
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: w3c/spec-prod@74189174ee80f2afd874719652b1152f1c62641f # v2
         with:
           GH_PAGES_BRANCH: gh-pages
           BUILD_FAIL_ON: warning
